@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-22T02:12:28.000Z",
+  "asOf": "2026-12-22T19:19:59.000Z",
   "source": "Nearby CBOT and ICE futures, delayed, via Yahoo Finance",
   "note": "Futures prices in dollars per unit. The page adds each crop's basis to get the local sell price.",
   "quotes": {
@@ -8,40 +8,40 @@
       "label": "Corn",
       "contract": "Mar-2027",
       "unit": "bu",
-      "price": 4.4675,
-      "time": "2026-12-22T02:11:47.000Z"
+      "price": 4.4325,
+      "time": "2026-12-22T19:19:59.000Z"
     },
     "soybeans": {
       "symbol": "ZS=F",
       "label": "Soybeans",
       "contract": "Mar-2027",
       "unit": "bu",
-      "price": 12.9375,
-      "time": "2026-12-22T02:12:28.000Z"
+      "price": 12.6575,
+      "time": "2026-12-22T19:19:55.000Z"
     },
     "wheat": {
       "symbol": "ZW=F",
       "label": "Chicago SRW wheat",
       "contract": "Mar-2",
       "unit": "bu",
-      "price": 5.5675,
-      "time": "2026-12-22T02:12:25.000Z"
+      "price": 5.4875,
+      "time": "2026-12-22T19:19:59.000Z"
     },
     "oats": {
       "symbol": "ZO=F",
       "label": "Oats",
       "contract": "Mar-2027",
       "unit": "bu",
-      "price": 3.6425,
-      "time": "2026-12-22T01:42:08.000Z"
+      "price": 3.555,
+      "time": "2026-12-22T19:15:27.000Z"
     },
     "cotton": {
       "symbol": "CT=F",
       "label": "Cotton No. 2",
       "contract": "",
       "unit": "lb",
-      "price": 0.8952,
-      "time": "2026-12-22T02:02:33.000Z"
+      "price": 0.901,
+      "time": "2026-12-22T19:19:59.000Z"
     }
   }
 }
